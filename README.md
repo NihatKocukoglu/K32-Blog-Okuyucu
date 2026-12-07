@@ -12,12 +12,12 @@ Veriler yüklenirken yükleniyor ekranı gösterme.
 
 Veri alınırken hata oluşması durumunda hata ekranı gösterme.
 
-Kullanıcı dostu arayüz.
+Kullanıcı dostu arayüz:
 
-Uygulama Ekranları
+1-Uygulama Ekranları
 
-Blog yazıları ekranı
+2-Blog yazıları ekranı
 
-Yükleniyor ekranı
+3-Yükleniyor ekranı
 
-Hata ekranı
+4-Hata ekranı
