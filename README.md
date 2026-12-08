@@ -18,6 +18,7 @@ Kullanıcı dostu arayüz:
 
 2-Blog yazıları ekranı
 
-3-Yükleniyor ekranı
+3-Hata ekranı
 
-4-Hata ekranı
+4-Yükleniyor ekranı
+
