@@ -16,7 +16,7 @@ Kullanıcı dostu arayüz :
 
 1-Uygulama Ekranları
 
-2-Blog yazıları ekranı
+2-Blog yazıları hakkında bir ekran 
 
 3-Hata ekranı
 
