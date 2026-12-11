@@ -1,6 +1,4 @@
-Proje Hakkında
-
-Bu proje, Mobil Uygulamalar Geliştirme dersi kapsamında geliştirilmiştir.
+Bu proje, Mobil Uygulamalar Geliştirme dersi kapsamında geliştirilmiştir .
 
 Uygulamanın amacı, "fiction" etiketiyle işaretlenmiş blog yazılarını listeleyen basit bir mobil blog okuyucu oluşturmaktır.
 
