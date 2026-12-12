@@ -1,38 +1,29 @@
-# Kurgu Okuru · BSM447 Dönem Ödevi
+# Kurgu Okuru 📚
 
-| | |
-|---|---|
-| **Öğrenci** | Nihat Kocukoğlu |
-| **Öğrenci no** | B221210054 |
-| **Konu** | K32 · Blog Okuyucu (DummyJSON Posts) |
-| **Varyant** | c · "fiction" etiketli yazılar |
-| **API** | https://dummyjson.com/posts/tag/fiction |
-| **Ek kural** | 5 · Yükleniyor ve hata ekranı |
-| **Kalıcı veri** | AsyncStorage (`@react-native-async-storage/async-storage`) |
+BSM447 Mobil Uygulama Geliştirme dersi için yaptığım dönem ödevi. Kısaca kurgu (fiction) etiketli blog yazılarını okuyabildiğin, beğendiklerini kaydedip sonra tekrar açabildiğin küçük bir uygulama.
 
-## Uygulama ne yapar?
+- **Öğrenci:** Nihat Kocukoğlu, B221210054
+- **Konu:** K32 · Blog Okuyucu
+- **Varyant:** c · "fiction" etiketli yazılar
+- **Ek kural:** 5 · Yükleniyor ve hata ekranı
+- **Kalıcı veri:** AsyncStorage
+- **API:** https://dummyjson.com/posts/tag/fiction
 
-React Native + Expo ile yazılmış, üç ekranlı bir blog okuyucu.
+## Neler yapabiliyor?
 
-- **Liste:** "fiction" etiketli yazıları API'den çeker (`fetch` + `useEffect`), `FlatList` ile listeler. Her satırda başlık, beğeni (`reactions.likes`) ve görüntülenme (`views`) sayısı var. Üstteki arama kutusu başlıkları büyük/küçük harfe duyarsız süzer.
-- **Detay:** Yazının metni (`body`), beğenmeme sayısı (`reactions.dislikes`), okuma süresi ve etiketleri (`tags`). Yazı navigasyon parametresiyle gelir (`route.params`). "Kaydet / Kaydedilenlerden çıkar" düğmesi buradadır.
-- **Kaydedilenler:** Kaydedilen yazılar. AsyncStorage'da tutulduğu için uygulama kapatılıp açılınca yerinde durur.
+Uygulamada üç ekran var. Liste ile Kaydedilenler alttaki sekmelerde duruyor, bir yazıya dokununca Detay ekranı bunların üstüne açılıyor.
 
-Düzen: Liste ve Kaydedilenler alt sekmelerde (Bottom Tab Navigator); Detay, Stack Navigator ile bunların üstünde açılır.
+**Liste:** Açılınca yazıları DummyJSON'dan çekiyor ve her yazının başlığını, kaç beğeni aldığını ve kaç kez okunduğunu gösteriyor. Üstteki kutuya bir şey yazınca liste anında süzülüyor. Büyük/küçük harf fark etmiyor, "TREE" yazsan da "tree" yazsan da aynı sonuç geliyor.
 
-### Konuya özel beklenti
+**Detay:** Yazının tamamı, beğenmeme sayısı ve tahmini okuma süresi burada. Okuma süresini kelime sayısını dakikada 200 kelimeye bölerek hesapladım. Yazının etiketleri altta küçük çipler olarak duruyor. Birine dokununca o etiketteki diğer yazılar ayrı bir listede açılıyor. Yazıyı kaydetme ve kaydedilenlerden çıkarma düğmesi de bu ekranda.
 
-- Detayda etiketler çip olarak görünür; bir çipe dokununca o etiketin yazıları `https://dummyjson.com/posts/tag/{etiket}` isteğiyle listelenir.
-- Okuma süresi kelime sayısından hesaplanır (dakikada 200 kelime, en az 1 dakika).
+**Kaydedilenler:** Kaydettiğin yazılar burada listeleniyor. Kayıtları AsyncStorage'da tuttuğum için uygulamayı tamamen kapatıp açsan da yerinde duruyorlar.
 
-### Ek kural 5 · Yükleniyor ve hata ekranı
+### Ek kural: yükleniyor ve hata ekranı
 
-- Veri gelirken ortada dönen gösterge ve "Yükleniyor…" yazısı görünür.
-- İnternet yokken ya da sunucu hata verirse hata mesajı ve "Tekrar dene" düğmesi çıkar; düğme isteği yeniden gönderir.
+Veri gelene kadar ekranın ortasında dönen bir gösterge ve "Yükleniyor…" yazısı çıkıyor. İnternet yoksa ya da sunucu cevap vermezse uygulama çökmüyor; bir hata mesajı ve "Tekrar dene" düğmesi gösteriyor. İnternet gelince düğmeye basmak yeterli, liste yeniden yükleniyor. Bunu telefonu uçak moduna alarak denedim.
 
 ## Ekran görüntüleri
-
-Görseller `screenshots/` klasöründedir.
 
 | Liste | Detay | Kaydedilenler |
 |---|---|---|
@@ -41,31 +32,34 @@ Görseller `screenshots/` klasöründedir.
 ## Bağlantılar
 
 - **APK:** _(EAS Build bağlantısı buraya)_
-- **Ekran kaydı (≤ 1 dk):** _(video bağlantısı buraya)_
+- **Ekran kaydı (1 dk):** _(video bağlantısı buraya)_
 
-## Çalıştırma
+## Nasıl çalıştırılır?
 
 ```bash
 npm install
-npx expo-doctor
 npx expo start
 ```
 
-Expo SDK 57 ile yazıldı; telefondaki Expo Go'nun SDK 57'yi desteklemesi gerekir.
+Terminalde çıkan QR kodu telefondaki Expo Go ile okutman yeterli. Proje Expo SDK 57 ile yazıldı, Expo Go'nun da bu sürümü desteklemesi gerekiyor. Telefonla bilgisayar aynı ağda değilse `npx expo start --tunnel` ile açılabiliyor.
 
-APK üretimi:
+APK'yı şu komutla ürettim:
 
 ```bash
 eas build -p android --profile preview
 ```
 
-## Proje yapısı
+## Kod nerede?
 
 ```
-App.js                      Navigasyon (Bottom Tab + Stack)
-src/screens/ListScreen.js   Liste ekranı (fetch, arama, yükleniyor/hata)
-src/screens/DetailScreen.js Detay ekranı (etiket çipleri, okuma süresi, kaydet)
-src/screens/SavedScreen.js  Kaydedilenler ekranı
-src/components/PostRow.js   Liste satırı
-src/storage.js              AsyncStorage ile kaydet / çıkar / oku
+App.js                       navigasyon: alt sekmeler ve Stack
+src/screens/ListScreen.js    liste, arama, yükleniyor/hata ekranı
+src/screens/DetailScreen.js  detay, etiket çipleri, okuma süresi, kaydet düğmesi
+src/screens/SavedScreen.js   kaydedilenler
+src/components/PostRow.js    listedeki tek satır
+src/storage.js               AsyncStorage ile kaydetme, silme, okuma
 ```
+
+## Kullandıklarım
+
+React Native, Expo, React Navigation (Bottom Tab ve Native Stack), AsyncStorage. Veriler [DummyJSON](https://dummyjson.com)'dan geliyor.
