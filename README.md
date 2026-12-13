@@ -1,4 +1,4 @@
-# Kurgu Okuru 📚
+# Kurgu Okuru 
 
 BSM447 Mobil Uygulama Geliştirme dersi için yaptığım dönem ödevi. Kısaca kurgu (fiction) etiketli blog yazılarını okuyabildiğin, beğendiklerini kaydedip sonra tekrar açabildiğin küçük bir uygulama.
 
