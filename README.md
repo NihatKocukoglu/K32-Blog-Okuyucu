@@ -9,7 +9,7 @@ BSM447 Mobil Uygulama Geliştirme dersi için yaptığım dönem ödevi. Kısaca
 - **Kalıcı veri:** AsyncStorage
 - **API:** https://dummyjson.com/posts/tag/fiction
 
-## Neler yapabiliyor?
+## uygulamam Neler yapabiliyor?
 
 Uygulamada üç ekran var. Liste ile Kaydedilenler alttaki sekmelerde duruyor, bir yazıya dokununca Detay ekranı bunların üstüne açılıyor.
 
