@@ -31,8 +31,7 @@ Veri gelene kadar ekranın ortasında dönen bir gösterge ve "Yükleniyor…" y
 
 ## Bağlantılar
 
-- **APK:** _(EAS Build bağlantısı buraya)_
-- **Ekran kaydı (1 dk'dan kısa):** [video/ekran-kaydi.mp4](video/ekran-kaydi.mp4)
+- **Ekran kaydı :** [video/ekran-kaydi.mp4](video/ekran-kaydi.mp4)
 
 Videoda sırayla şunlar var: internet kapalıyken açılan hata ekranı, internet açılınca "Tekrar dene" ile yüklenen liste, "RAIN" yazınca küçük harfli "rain" başlığını bulan arama, bir yazının detayı ve kaydedilmesi, #magical etiketine dokununca açılan liste, Kaydedilenler sekmesi ve en son uygulama tamamen kapatılıp açıldıktan sonra yerinde duran kayıtlar.
 
