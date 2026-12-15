@@ -1,4 +1,4 @@
-# Kurgu Okuru 
+# Kurgu Okuru 📚
 
 BSM447 Mobil Uygulama Geliştirme dersi için yaptığım dönem ödevi. Kısaca kurgu (fiction) etiketli blog yazılarını okuyabildiğin, beğendiklerini kaydedip sonra tekrar açabildiğin küçük bir uygulama.
 
@@ -9,7 +9,7 @@ BSM447 Mobil Uygulama Geliştirme dersi için yaptığım dönem ödevi. Kısaca
 - **Kalıcı veri:** AsyncStorage
 - **API:** https://dummyjson.com/posts/tag/fiction
 
-## uygulamam Neler yapabiliyor?
+## Neler yapabiliyor?
 
 Uygulamada üç ekran var. Liste ile Kaydedilenler alttaki sekmelerde duruyor, bir yazıya dokununca Detay ekranı bunların üstüne açılıyor.
 
@@ -21,18 +21,20 @@ Uygulamada üç ekran var. Liste ile Kaydedilenler alttaki sekmelerde duruyor, b
 
 ### Ek kural: yükleniyor ve hata ekranı
 
-Veri gelene kadar ekranın ortasında dönen bir gösterge ve "Yükleniyor…" yazısı çıkıyor. İnternet yoksa ya da sunucu cevap vermezse uygulama çökmüyor; bir hata mesajı ve "Tekrar dene" düğmesi gösteriyor. İnternet gelince düğmeye basmak yeterli, liste yeniden yükleniyor. Bunu telefonu uçak moduna alarak denedim.
+Veri gelene kadar ekranın ortasında dönen bir gösterge ve "Yükleniyor…" yazısı çıkıyor. İnternet yoksa ya da sunucu cevap vermezse uygulama çökmüyor; bir hata mesajı ve "Tekrar dene" düğmesi gösteriyor. İnternet gelince düğmeye basmak yeterli, liste yeniden yükleniyor. Bunu uçak modunu açarak denedim, videonun başında da görünüyor.
 
 ## Ekran görüntüleri
 
-| Liste | Detay | Kaydedilenler |
-|---|---|---|
-| ![Liste](screenshots/liste.png) | ![Detay](screenshots/detay.png) | ![Kaydedilenler](screenshots/kaydedilenler.png) |
+| Liste | Detay | Kaydedilenler | İnternet yokken |
+|---|---|---|---|
+| ![Liste](screenshots/liste.png) | ![Detay](screenshots/detay.png) | ![Kaydedilenler](screenshots/kaydedilenler.png) | ![Hata](screenshots/hata.png) |
 
 ## Bağlantılar
 
 - **APK:** _(EAS Build bağlantısı buraya)_
-- **Ekran kaydı (1 dk):** _(video bağlantısı buraya)_
+- **Ekran kaydı (1 dk'dan kısa):** [video/ekran-kaydi.mp4](video/ekran-kaydi.mp4)
+
+Videoda sırayla şunlar var: internet kapalıyken açılan hata ekranı, internet açılınca "Tekrar dene" ile yüklenen liste, "RAIN" yazınca küçük harfli "rain" başlığını bulan arama, bir yazının detayı ve kaydedilmesi, #magical etiketine dokununca açılan liste, Kaydedilenler sekmesi ve en son uygulama tamamen kapatılıp açıldıktan sonra yerinde duran kayıtlar.
 
 ## Nasıl çalıştırılır?
 
